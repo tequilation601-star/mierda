@@ -1,0 +1,310 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Test Control Iteractivo 3D (By:Irineu)">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MENU VHS 3D SERIES Y PELICULAS</title>
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- <model-viewer> HTML element -->
+<model-viewer src="tapes.glb"
+              camera-controls tone-mapping="neutral" 
+              poster="barra.gif" 
+              shadow-intensity="1" 
+              min-camera-orbit="auto 62deg 21.97m" 
+              max-camera-orbit="auto 106deg auto" 
+              camera-orbit="0.6691deg 86.02deg 20.92m" 
+              field-of-view="24.02deg" min-field-of-view="26.25deg" 
+              disable-tap
+              autoplay>
+
+    
+
+
+
+
+
+     
+
+
+     
+
+
+     
+<style> /* <-----------------POPUP-------------------> */
+        /* Estilos del Popup */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        /* Definición de la animación */
+        @keyframes aparecer {
+            0% { transform: translate(-50%, -50%) scale(0.1); opacity: 0; }
+            100% { transform: translate(-50%, -50%) scale(1); }
+        }
+
+        @keyframes desaparecer {
+            0% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+
+        .popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.5); /* Inicialmente oculto y en escala 0.5 */
+            width: 350px;
+            height: 500px;
+            background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            z-index: 999;
+            border-radius: 20px;
+        }
+
+        .popup .content {
+            text-align: center;
+            color: white;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            cursor: pointer;
+            color: white;
+            font-size: 20px;
+        }
+
+        /* Estilo de fondo oscurecido */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+            z-index: 998; /* Debajo del popup */
+            display: none; /* Oculto inicialmente */
+        }
+
+        .Hotspot:not([data-visible]) {
+            background: transparent; 
+            border: 0px solid transparent; 
+            box-shadow: none;
+            height: 32px;
+            pointer-events: none;
+            width: 32px;
+        }
+    </style>
+
+    <audio id="popupSound">
+        <source src="popup.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <!-- Botón de activación del Popup -->
+    <button class="Hotspot" slot="hotspot-15" data-position="3.253434151472018m 0.40703771860778426m -2.0147552117600513m" data-normal="0m 1.463294382412114e-7m -0.9999999999999893m" data-visibility-attribute="visible" onclick="var popupSound = document.getElementById('popupSound'); popupSound.play(); var popup = document.getElementById('popup'); var overlay = document.getElementById('overlay'); overlay.style.display = 'block'; popup.style.display = 'flex'; setTimeout(function() { popup.style.opacity = '1'; popup.style.animation = 'aparecer 0.5s ease forwards'; }, 100);">
+    </button>
+
+    <!-- Popup -->
+    <div class="popup" id="popup">
+        <!-- Contenido del Popup -->
+        <span class="close-btn" onclick="var popup = document.getElementById('popup'); var overlay = document.getElementById('overlay'); overlay.style.display = 'none'; popup.style.opacity = '0'; popup.style.animation = ''; setTimeout(function() { popup.style.display = 'none'; }, 500);">X</span>
+        <div class="content">
+            <h2>Mi Página Web</h2>
+            <!-- Imágenes con enlaces -->
+
+
+  
+
+
+            <a  href="1" onclick="var audio = new Audio('son1.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/tveyzxsdscdcul4knh310pmsqjpkyprk04b7p3cyllod7haehjy'; }; return false;">
+                <img src="im1.png" alt="Enlace 1">
+            </a>
+
+
+
+            <!-- Agrega aquí más imágenes con enlaces si es necesario -->
+        </div>
+    </div>
+
+    <!-- Overlay para oscurecer el fondo -->
+    <div class="overlay" id="overlay"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+    <button class="Hotspot" slot="hotspot-3" data-position="2.680858678376959m 7.567087974975848m 1.93458157757862m" data-normal="0m 1.1920930398368057e-7m 0.9999999999999929m" data-visibility-attribute="visible" 
+
+ <a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/startreek/'; }; return false;"> </a>
+</button>
+
+
+
+
+
+
+      <button class="Hotspot" slot="hotspot-4" data-position="2.362344505779159m 6.771381326793918m 1.9345816724342555m" data-normal="0m 1.1920930398368057e-7m 0.9999999999999929m" data-visibility-attribute="visible"
+
+<a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/lostinthespace/'; }; return false;"> </a>
+ </button>
+
+
+
+
+
+
+      <button class="Hotspot" slot="hotspot-5" data-position="1.9461071678775026m 5.975313152732947m 1.9345817673329886m" data-normal="0m 1.1920930398368057e-7m 0.9999999999999929m" data-visibility-attribute="visible"
+
+<a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/kungfu/'; }; return false;"> </a>
+</button>
+
+
+
+
+
+
+      <button class="Hotspot" slot="hotspot-6" data-position="2.8654990317106854m 5.181845026892118m 1.9345818619217716m" data-normal="0m 1.1920930398368057e-7m 0.9999999999999929m" data-visibility-attribute="visible" 
+
+<a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/familiamonster/'; }; return false;"> </a>
+</button>
+
+
+
+
+
+
+      <button class="Hotspot" slot="hotspot-7" data-position="2.5377347514355186m 4.365503269488596m 1.9345819592373041m" data-normal="0m 1.1920930398368057e-7m 0.9999999999999929m" data-visibility-attribute="visible" 
+
+<a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/southpark/'; }; return false;"> </a>
+</button>
+
+        
+
+
+
+
+      <button class="Hotspot" slot="hotspot-8" data-position="2.513679993579883m 3.5730680058034m 1.9345820537029605m" data-normal="0m 1.1920930398368057e-7m 0.9999999999999929m" data-visibility-attribute="visible" 
+
+<a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/anibal/'; }; return false;"> </a>
+</button>
+
+
+
+
+
+
+
+
+
+      <button class="Hotspot" slot="hotspot-9" data-position="2.513645297044306m 2.7702902265887186m 1.9345821494015443m" data-normal="0m 1.1920930398368057e-7m 0.9999999999999929m" data-visibility-attribute="visible" 
+
+      <a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/somosloquehay/'; }; return false;"> </a>
+</button>
+
+
+
+
+
+
+      <button class="Hotspot" slot="hotspot-11" data-position="2.329526974091225m 1.996846747210393m 1.9345822416031997m" data-normal="0m 1.1920930398368057e-7m 0.9999999999999929m" data-visibility-attribute="visible" 
+
+      <a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/lagrimasdesol/'; }; return false;"> </a>
+</button>
+
+
+
+
+
+
+
+      <button class="Hotspot" slot="hotspot-12" data-position="2.917967665663692m 1.2179412695538148m 1.8849688346048343m" data-normal="-0.001976777558556017m 1.1920907106936353e-7m 0.9999980461733262m" data-visibility-attribute="visible"
+
+<a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/parasitos/'; }; return false;"> </a>
+</button>
+
+
+
+
+
+
+
+      <button class="Hotspot" slot="hotspot-13" data-position="2.5583741496426784m 0.41768461156960135m 1.8848896471215515m" data-normal="-0.001976777932385835m 1.1920907106927545e-7m 0.9999980461725874m" data-visibility-attribute="visible" 
+
+<a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineusite2.netlify.app/junge/'; }; return false;"> </a>
+</button>
+
+
+
+
+
+
+<button class="Hotspot" slot="hotspot-14" data-position="-3.041621228624771m 0.46395476400642455m -2.236122657119642m" data-normal="0m -1.1920930398368057e-7m -0.9999999999999929m" data-visibility-attribute="visible" 
+
+<a onclick="var audio = new Audio('beep.mp3'); audio.play(); audio.onended = function() { window.location.href = 'https://irineuportafolio.netlify.app/'; }; return false;"> </a>
+</button>
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   </model-viewer> 
+    <!-- Loads <model-viewer> for browsers: -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+  </body>
+</html>

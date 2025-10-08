@@ -1,0 +1,42 @@
+<style>
+    /* Estilos del Popup */
+    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+
+    /* Definición de la animación */
+    @keyframes aparecer {
+      0% { opacity: 0; } /* Opacidad inicial */
+      100% { opacity: 1; } /* Opacidad final */
+    }
+
+    .popup {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 400px; /* Tamaño cuadrado del popup */
+      height: 400px; /* Tamaño cuadrado del popup */
+      backdrop-filter: blur(5px); /* Aplica el efecto de borroso al fondo */
+      -webkit-backdrop-filter: blur(5px); /* Para compatibilidad con Safari */
+      background-color: rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0; /* Inicialmente oculto */
+      animation: aparecer 0.5s ease 2s forwards; /* Animación de aparición con retraso de 2 segundos */
+      z-index: 999;
+      border-radius: 20px; /* Esquinas redondeadas */
+    }
+
+    .popup .content {
+      text-align: center;
+      color: white;
+    }
+  </style>
+  <!-- Popup -->
+  <div class="popup" id="popup">
+    <div class="content">
+      <!-- Contenido del Popup -->
+      <h2>¡Bienvenido!</h2>
+      <p>Gracias por visitar nuestra página.</p>
+    </div>
+  </div>

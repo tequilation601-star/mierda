@@ -1,0 +1,55 @@
+:not(:defined) > * {
+  display: none;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+model-viewer {
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.Hotspot {
+  background: none;
+  border-radius: 32px; 
+  border: 0;
+  box-sizing: transparent;
+  cursor: pointer;
+  height: 50px;
+  padding: 8px; 
+  position: relative;
+  transition: opacity 0.3s;
+  width: 50px;
+ 
+
+  box-shadow: 0 0px 0px rgba(0, 0, 0, 0.0); /* QUITAR LA SOMBRA DE  todos los hot spots *
+}
+
+
+
+
+
+
+
